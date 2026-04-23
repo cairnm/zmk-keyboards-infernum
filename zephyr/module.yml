@@ -1,3 +1,4 @@
+name: zmk-keyboard-infernum
 build:
   settings:
     board_root: .
