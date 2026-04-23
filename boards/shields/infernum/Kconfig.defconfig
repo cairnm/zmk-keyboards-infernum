@@ -1,0 +1,6 @@
+if SHIELD_INFERNUM
+
+config ZMK_KEYBOARD_NAME
+    default "Infernum"
+
+endif
